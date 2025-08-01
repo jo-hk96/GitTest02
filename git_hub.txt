@@ -1,0 +1,10 @@
+echo "# GitTest03" >> README.md //# GitTest03 내용으로 README.md 생성
+git init // 파일생성
+git add README.md // git 파일추가
+git commit -m "first commit" // 커밋 이름
+git branch -M main //
+git remote add origin https://github.com/jo-hk96/GitTest03.git // 내 주소 추가
+git remte set-url origin // 바꿀주소
+git push -u origin main // 저장된 파일 업로드
+
+
